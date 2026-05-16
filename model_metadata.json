@@ -1,0 +1,56 @@
+{
+  "target": "Exam_Score",
+  "random_state": 42,
+  "test_size": 0.2,
+  "n_train": 5285,
+  "n_test": 1322,
+  "feature_columns": [
+    "Hours_Studied",
+    "Attendance",
+    "Parental_Involvement",
+    "Access_to_Resources",
+    "Sleep_Hours",
+    "Previous_Scores",
+    "Motivation_Level",
+    "Tutoring_Sessions",
+    "Family_Income",
+    "Teacher_Quality",
+    "Peer_Influence",
+    "Physical_Activity",
+    "Parental_Education_Level",
+    "Distance_from_Home",
+    "Extracurricular_Activities_No",
+    "Extracurricular_Activities_Yes",
+    "Internet_Access_No",
+    "Internet_Access_Yes",
+    "School_Type_Private",
+    "School_Type_Public",
+    "Learning_Disabilities_No",
+    "Learning_Disabilities_Yes",
+    "Gender_Female",
+    "Gender_Male"
+  ],
+  "models": {
+    "simple_attendance": {
+      "display_name": "Régression linéaire simple - Présence",
+      "description": "Modèle de la séance 2 : une seule variable explicative (présence).",
+      "equation": "Exam_Score = 51.4683 + 0.1971 x Attendance",
+      "metrics": {
+        "R2": 0.3476157579118132,
+        "MAE": 2.1079035701473057,
+        "MSE": 9.22149854219608,
+        "RMSE": 3.0366920394067094
+      }
+    },
+    "ridge_all_variables": {
+      "display_name": "Ridge alpha=10 - toutes les variables",
+      "description": "Modèle de déploiement : bon compromis entre performance, stabilité et interprétabilité.",
+      "metrics": {
+        "R2": 0.7709387091501291,
+        "MAE": 0.4445460557354823,
+        "MSE": 3.237797946934632,
+        "RMSE": 1.7993882146259135
+      }
+    }
+  }
+}
